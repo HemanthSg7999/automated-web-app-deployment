@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automated Web App Deployment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>DevOps Deployment Dashboard</h2>
+        <span class="live">● LOCAL SERVER</span>
+    </header>
+
+    <main>
+        <h1>Automated Web App Deployment</h1>
+        <p class="subtitle">Monitor and manage application deployment</p>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Application Status</h3>
+                <p id="appStatus" class="green">Running</p>
+            </div>
+
+            <div class="card">
+                <h3>Build Status</h3>
+                <p id="buildStatus">Not Started</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Deployments</h3>
+                <p id="totalDeployments">0</p>
+            </div>
+        </section>
+
+        <section class="deployment">
+            <h2>Deployment Control</h2>
+            <p>Click below to simulate a new deployment.</p>
+            <button onclick="deployApp()">Deploy Application</button>
+            <button class="stop" onclick="stopApp()">Stop Application</button>
+            <p id="message">Waiting for deployment...</p>
+        </section>
+
+        <section class="history">
+            <h2>Deployment History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Deployment</th>
+                        <th>Status</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody id="history">
+                    <tr>
+                        <td colspan="3">No deployments yet</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
